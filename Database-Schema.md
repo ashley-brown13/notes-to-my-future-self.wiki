@@ -33,6 +33,8 @@
 * tagId references Tags table
 * userId references Users table
 
+# Bonus
+
 ## **Playlist Notes**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
