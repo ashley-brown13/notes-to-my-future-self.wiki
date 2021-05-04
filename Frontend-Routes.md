@@ -12,14 +12,14 @@ This page displays a signup form.
 ## **/users/:userId/notes**
 This page displays all of the users text notes. 
 
+## **/users/:userId/notes/noteId**
+This page displays one of the users text notes.
+
 ## **/users/:userId/notes/create**
 This page displays a create text note form.
 
 ## **/users/:userId/notes/edit**
 This page displays an edit text note form.
-
-## **/users/:userId/notes/noteId**
-This page displays one of the users text notes.
 
 ## **/users/:userId/tags/:tagId**
 This page displays all of the users text/playlist/video notes that are stored under that tag.
