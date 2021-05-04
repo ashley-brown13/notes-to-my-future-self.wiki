@@ -71,7 +71,7 @@
 * tagId references Tags table
 * userId references Users table
 
-# Bonus: 
+# Extra Bonus: 
 
 ## **Email Notes**
 
