@@ -13,7 +13,7 @@
 * POST /api/users/:userId/tags/create
 * DELETE /api/users/:userId/tags/delete
 
-# Bonus
+# BONUS
 
 ## Playlist Notes
 * GET /api/users/:userId/playlists
@@ -29,4 +29,10 @@
 * PATCH /api/users/:userId/videos/:videoId/edit
 * DELETE /api/users/:userId/videos/:videoId/delete
 
+# EXTRA BONUS
 
+## Email Notes
+* GET /api/users/:userId/emails
+* POST /api/users/:userId/emails/create
+* PATCH /api/users/:userId/emails/edit
+* DELETE /api/users/:userId/emails/delete
