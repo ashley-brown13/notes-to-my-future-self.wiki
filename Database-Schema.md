@@ -27,7 +27,7 @@
 | background  | string(250) | not null              |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
-| tagID       | integer     | null                  |
+| tagId       | integer     | null                  |
 | userId      | integer     | not null              |
 
 * tagId references Tags table
@@ -45,7 +45,7 @@
 | spotifyLink | string(256) | not null              |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
-| tagID       | integer     | null                  |
+| tagId       | integer     | null                  |
 | userId      | integer     | not null              |
 
 * tagId references Tags table
@@ -63,7 +63,7 @@
 | videoLink   | string(256) | not null              |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
-| tagID       | integer     | null                  |
+| tagId       | integer     | null                  |
 | userId      | integer     | not null              |
 
 * tagId references Tags table
@@ -71,3 +71,14 @@
 
 # Bonus: 
 
+## **Email Notes**
+
+|Column Name  | Data Type   | Details   |
+| ----------- | ----------- | --------- |
+| id          | integer         | not null, primary key |
+| userQuote   | string(256)     | not null              |
+| frequency   | integer         | not null              |
+| userId      | integer         | not null              |
+
+* userId references Users table
+* frequency given as an option of 1-7 days 
