@@ -3,16 +3,46 @@
 ## /users/login
 This page displays a log in form
 
-* GET /users/login
-* POST /users/login
-
 ## **/users/signup**
 This page displays a signup form.
-
-* GET /users/signup
-* POST /users/signup
 
 ## **/users/:userId**
 This page displays 5 randomly selected of each of the following: notes, playlist notes, video notes
 
 ## **/users/:userId/notes/create**
+This page displays a create text note form.
+
+## **/users/:userId/playlists/create**
+This page displays a create playlist note form.
+
+## **/users/:userId/videos/create**
+This page displays a create video note form.
+
+## **/users/:userId/notes/edit**
+This page displays an edit text note form.
+
+## **/users/:userId/playlists/edit**
+This page displays an edit playlist note form.
+
+## **/users/:userId/videos/edit**
+This page displays an edit video note form.
+
+## **/users/:userId/notes**
+This page displays all of the users text notes.
+
+## **/users/:userId/playlists**
+This page displays all of the users playlist notes.
+
+## **/users/:userId/videos**
+This page displays all of the users video notes.
+
+## **/users/:userId/tags/:tagId**
+This page displays all of the users text/playlist/video notes that are stored under that tag.
+
+
+
+
+
+
+
+
