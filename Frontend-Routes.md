@@ -24,7 +24,7 @@ This page displays an edit text note form.
 ## **/users/:userId/tags/:tagId**
 This page displays all of the users text/playlist/video notes that are stored under that tag.
 
-# Bonus
+# BONUS
 
 ## **/users/:userId**
 This page displays 5 randomly selected of each of the following: notes, playlist notes, video notes
@@ -53,6 +53,13 @@ This page displays one of the users playlist notes.
 ## **/users/:userId/videos/:videoId**
 This page displays one of the users video notes.
 
+# EXTRA BONUS
+
+## **/users/:userId/emails/create**
+This page displays a form to set up emails.
+
+## **/users/:userId/emails/edit**
+This page displays a form to edit emails.
 
 
 
