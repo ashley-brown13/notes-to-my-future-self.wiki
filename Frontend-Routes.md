@@ -22,8 +22,7 @@ This page displays a create text note form.
 This page displays an edit text note form.
 
 ## **/users/:userId/tags**
-This page displays all of the users tags.
-This page displays a create tag form.
+This page displays all of the users tags and a create tag form.
 
 ## **/users/:userId/tags/:tagId**
 This page displays all of the users text/playlist/video notes that are stored under that tag.
