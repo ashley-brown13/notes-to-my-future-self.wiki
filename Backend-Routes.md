@@ -7,6 +7,14 @@
 * PATCH /api/users/:userId/notes/:noteId/edit
 * DELETE /api/users/:userId/notes/:noteId/delete
 
+## Tags
+* GET /api/users/:userId/tags
+* GET /api/users/:userId/tags/:tagId
+* POST /api/users/:userId/tags/create
+* DELETE /api/users/:userId/tags/delete
+
+# Bonus
+
 ## Playlist Notes
 * GET /api/users/:userId/playlists
 * GET /api/users/:userId/playlists/:playlistId
@@ -21,8 +29,4 @@
 * PATCH /api/users/:userId/videos/:videoId/edit
 * DELETE /api/users/:userId/videos/:videoId/delete
 
-## Tags
-* GET /api/users/:userId/tags
-* GET /api/users/:userId/tags/:tagId
-* POST /api/users/:userId/tags/create
-* DELETE /api/users/:userId/tags/delete
+
