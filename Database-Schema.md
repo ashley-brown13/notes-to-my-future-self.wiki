@@ -33,7 +33,7 @@
 * tagId references Tags table
 * userId references Users table
 
-# Bonus
+# BONUS
 
 ## **Playlist Notes**
 |Column Name  | Data Type   | Details   |
@@ -71,7 +71,7 @@
 * tagId references Tags table
 * userId references Users table
 
-# Extra Bonus: 
+# EXTRA BONUS: 
 
 ## **Email Notes**
 
