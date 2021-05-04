@@ -39,6 +39,15 @@ This page displays all of the users playlist notes.
 ## **/users/:userId/videos**
 This page displays all of the users video notes.
 
+## **/users/:userId/notes/noteId**
+This page displays one of the users text notes.
+
+## **/users/:userId/playlists/:playlistId**
+This page displays one of the users playlist notes.
+
+## **/users/:userId/videos/:videoId**
+This page displays one of the users video notes.
+
 ## **/users/:userId/tags/:tagId**
 This page displays all of the users text/playlist/video notes that are stored under that tag.
 
