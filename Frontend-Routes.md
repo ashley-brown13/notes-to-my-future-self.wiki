@@ -1,5 +1,8 @@
 # User-facing routes
 
+## /
+This page displays a splash page.
+
 ## /users/login
 This page displays a log in form
 
