@@ -1,38 +1,47 @@
 # User-facing routes
 
-## /
+## **/**
 This page displays a splash page.
 
-## /users/login
+## **/login**
 This page displays a log in form
 
-## **/users/signup**
+## **/signup**
 This page displays a signup form.
 
-## **/users/:userId/notes**
+## **/home**
+This page displays 5 randomly selected of each of the following: text notes, playlist notes, video notes.
+
+## **/notes**
 This page displays all of the users text notes. 
 
-## **/users/:userId/notes/noteId**
-This page displays one of the users text notes.
+## **/music**
+This page displays all of the users playlists notes.
 
-## **/users/:userId/notes/create**
+## **/videos**
+This page displays all of the users video notes.
+
+## **/notes/:noteId**
+This page displays one of the users text, playlist, or video notes.
+
+## **/notes/create**
 This page displays a create text note form.
 
-## **/users/:userId/notes/edit**
+## **/notes/edit**
 This page displays an edit text note form.
 
-## **/users/:userId/tags**
+## **/tags**
 This page displays all of the users tags and a create tag form.
 
-## **/users/:userId/tags/:tagId**
+## **/tags/:tagId**
 This page displays all of the users text/playlist/video notes that are stored under that tag.
 
 # BONUS
 
-## **/users/:userId/emails/create**
+## **/emails/create**
 This page displays a form to set up emails.
 
-## **/users/:userId/emails/edit**
+## **/emails/edit**
 This page displays a form to edit emails.
 
 
