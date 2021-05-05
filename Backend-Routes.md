@@ -2,6 +2,9 @@
 
 ## Notes
 * GET /api/notes
+* GET /api/notes/text
+* GET /api/notes/music
+* GET /api/notes/video
 * GET /api/notes/:noteId
 * POST /api/notes/create
 * PATCH /api/notes/:noteId/edit
