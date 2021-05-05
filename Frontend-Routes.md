@@ -12,13 +12,13 @@ This page displays a signup form.
 ## **/home**
 This page displays 5 randomly selected of each of the following: text notes, playlist notes, video notes.
 
-## **/notes**
+## **/notes/text**
 This page displays all of the users text notes. 
 
-## **/music**
+## **/notes/music**
 This page displays all of the users playlists notes.
 
-## **/videos**
+## **/notes/videos**
 This page displays all of the users video notes.
 
 ## **/notes/:noteId**
