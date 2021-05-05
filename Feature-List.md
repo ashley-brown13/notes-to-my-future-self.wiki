@@ -1,5 +1,5 @@
 # MVP List
-Notes To My Future Self is a website where users can create and view notes, playlist notes, and video notes. The website aims to be a sort of online memory box.
+Notes To My Future Self is a website where users can create and view notes, music notes, and video notes. The website aims to be a sort of online memory box.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out
@@ -18,8 +18,8 @@ Notes To My Future Self is a website where users can create and view notes, play
 * Logged in users can add tags to their notes, playlists, and videos. 
 * Logged in users can view their notes organized by tags.
 
-## 5. Playlists
-* Logged in users can CRUD a playlist note.
+## 5. Music
+* Logged in users can CRUD a music note.
 
 ## 6. Videos
 * Logged in users can CRUD a video note.
