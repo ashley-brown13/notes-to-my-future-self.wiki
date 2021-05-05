@@ -11,13 +11,13 @@
 |Column Name  | Data Type   | Details               |
 | ----------- | ----------- | ---------             |
 | id          | integer     | not null, primary key |
+| title       | string(100) | not null              |
 | greeting    | string(100) | null                  |
 | closing     | string(100) | null                  |
 | note        | text        | not null              |
 | background  | string(256) | not null              |
 | createdAt   | date        | not null              |
 | updatedAt   | date        | not null              |
-| title       | string(100) | null                  |
 | spotifyLink | string(256) | null                  |
 | videoLink   | string(256) | null                  |
 | userId      | integer     | not null, foreign key |
