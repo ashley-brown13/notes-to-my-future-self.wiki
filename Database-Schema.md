@@ -14,7 +14,7 @@
 | title       | string(100) | not null              |
 | greeting    | string(100) | null                  |
 | closing     | string(100) | null                  |
-| note        | text        | not null              |
+| noteBody    | text        | not null              |
 | background  | string(256) | not null              |
 | createdAt   | date        | not null              |
 | updatedAt   | date        | not null              |
