@@ -29,35 +29,6 @@ This page displays all of the users text/playlist/video notes that are stored un
 
 # BONUS
 
-## **/users/:userId**
-This page displays 5 randomly selected of each of the following: notes, playlist notes, video notes
-
-## **/users/:userId/playlists/create**
-This page displays a create playlist note form.
-
-## **/users/:userId/videos/create**
-This page displays a create video note form.
-
-## **/users/:userId/playlists/edit**
-This page displays an edit playlist note form.
-
-## **/users/:userId/videos/edit**
-This page displays an edit video note form.
-
-## **/users/:userId/playlists**
-This page displays all of the users playlist notes.
-
-## **/users/:userId/videos**
-This page displays all of the users video notes.
-
-## **/users/:userId/playlists/:playlistId**
-This page displays one of the users playlist notes.
-
-## **/users/:userId/videos/:videoId**
-This page displays one of the users video notes.
-
-# EXTRA BONUS
-
 ## **/users/:userId/emails/create**
 This page displays a form to set up emails.
 
