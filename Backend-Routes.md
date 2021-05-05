@@ -1,22 +1,22 @@
 # Backend Routes
 
 ## Notes
-* GET /api/users/:userId/notes
-* GET /api/users/:userId/notes/:noteId
-* POST /api/users/:userId/notes/create
-* PATCH /api/users/:userId/notes/:noteId/edit
-* DELETE /api/users/:userId/notes/:noteId/delete
+* GET /api/notes
+* GET /api/notes/:noteId
+* POST /api/notes/create
+* PATCH /api/notes/:noteId/edit
+* DELETE /api/notes/:noteId/delete
 
 ## Tags
-* GET /api/users/:userId/tags
-* GET /api/users/:userId/tags/:tagId
-* POST /api/users/:userId/tags/create
-* DELETE /api/users/:userId/tags/delete
+* GET /api/tags
+* GET /api/tags/:tagId
+* POST /api/tags/create
+* DELETE /api/tags/delete
 
 # BONUS
 
 ## Email Notes
-* GET /api/users/:userId/emails
-* POST /api/users/:userId/emails/create
-* PATCH /api/users/:userId/emails/edit
-* DELETE /api/users/:userId/emails/delete
+* GET /api/emails
+* POST /api/emails/create
+* PATCH /api/emails/edit
+* DELETE /api/emails/delete
