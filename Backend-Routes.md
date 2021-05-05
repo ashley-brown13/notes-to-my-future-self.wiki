@@ -15,22 +15,6 @@
 
 # BONUS
 
-## Playlist Notes
-* GET /api/users/:userId/playlists
-* GET /api/users/:userId/playlists/:playlistId
-* POST /api/users/:userId/playlists/create
-* PATCH /api/users/:userId/playlists/:playlistId/edit
-* DELETE /api/users/:userId/playlists/:playlistId/delete
-
-## Video Notes
-* GET /api/users/:userId/videos
-* GET /api/users/:userId/videos/:videoId
-* POST /api/users/:userId/videos/create
-* PATCH /api/users/:userId/videos/:videoId/edit
-* DELETE /api/users/:userId/videos/:videoId/delete
-
-# EXTRA BONUS
-
 ## Email Notes
 * GET /api/users/:userId/emails
 * POST /api/users/:userId/emails/create
