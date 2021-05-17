@@ -10,13 +10,13 @@ Notes To My Future Self is a website where users can create and view notes, musi
 
 ## 2. Hosting on Heroku
 
-## 3. Text Notes
-* Logged in users can CRUD a text note.
-
-## 4. Tags
+## 3. Tags
 * Logged in users can create and delete tags.
-* Logged in users can add tags to their notes, playlists, and videos. 
+* Logged in users can add tags to their text, music, and video notes. 
 * Logged in users can view their notes organized by tags.
+
+## 4. Text Notes
+* Logged in users can CRUD a text note.
 
 ## 5. Music Notes
 * Logged in users can CRUD a music note.
